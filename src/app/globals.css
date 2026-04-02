@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-space: var(--font-space), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-brand-bg: #0B0B0D;
+  --color-brand-primary: #7B3FE4;
+  --color-brand-glow: #A144F2;
+  --color-brand-text: #E1E1E6;
+  --color-brand-highlight: #22D3EE;
+
+  --color-background: var(--color-brand-bg);
+  --color-foreground: var(--color-brand-text);
+  --color-ring: var(--color-brand-primary);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-inter);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-space);
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px var(--color-brand-glow);
+  }
+  .box-glow {
+    box-shadow: 0 0 20px rgba(161, 68, 242, 0.4);
+  }
+  .box-glow-strong {
+    box-shadow: 0 0 30px rgba(123, 63, 228, 0.6);
+  }
+  .glass {
+    background: rgba(11, 11, 13, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  .glass-card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /* Parallax Effects */
+  .parallax-element {
+    will-change: transform;
+  }
+
+  /* Digital Marketing Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes spin-reverse {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+  }
+
+  @keyframes orbit {
+    0% { transform: rotate(0deg) translateX(60px) rotate(0deg); }
+    100% { transform: rotate(360deg) translateX(60px) rotate(-360deg); }
+  }
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes glow-pulse {
+    0%, 100% { text-shadow: 0 0 20px var(--color-brand-glow); }
+    50% { text-shadow: 0 0 30px var(--color-brand-glow), 0 0 40px var(--color-brand-glow); }
+  }
+
+  @keyframes bounce-gentle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 20s linear infinite;
+  }
+
+  .animate-spin-reverse {
+    animation: spin-reverse 15s linear infinite;
+  }
+
+  .animate-orbit {
+    animation: orbit 8s linear infinite;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 1s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 1s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-glow-pulse {
+    animation: glow-pulse 2s ease-in-out infinite;
+  }
+
+  .animate-bounce-gentle {
+    animation: bounce-gentle 2s ease-in-out infinite;
+  }
+
+  /* ===== LIQUID ANIMATIONS ===== */
+  @keyframes liquid-morph {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      filter: blur(80px);
+    }
+    25% {
+      transform: translate(30px, -30px) scale(1.1);
+      filter: blur(85px);
+    }
+    50% {
+      transform: translate(-20px, 30px) scale(0.95);
+      filter: blur(75px);
+    }
+    75% {
+      transform: translate(40px, 20px) scale(1.05);
+      filter: blur(80px);
+    }
+  }
+
+  @keyframes liquid-wave {
+    0%, 100% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(25px);
+    }
+  }
+
+  @keyframes liquid-wave-delayed {
+    0%, 100% {
+      transform: translateX(-25px);
+    }
+    50% {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes liquid-stretch {
+    0%, 100% {
+      transform: scaleX(1) scaleY(1);
+    }
+    50% {
+      transform: scaleX(1.3) scaleY(0.8);
+    }
+  }
+
+  @keyframes liquid-pulse {
+    0%, 100% {
+      opacity: 0;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+  }
+
+  /* ===== SCROLL ANIMATIONS ===== */
+  @keyframes scroll-fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scroll-fade-down {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scroll-fade-left {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes scroll-fade-right {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes scroll-scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes scroll-liquid-in {
+    0% {
+      opacity: 0;
+      clip-path: polygon(0 0, 100% 0, 100% 30%, 0 70%);
+    }
+    100% {
+      opacity: 1;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+
+  /* ===== TAILWIND UTILITIES ===== */
+  .animate-liquid-morph {
+    animation: liquid-morph 8s ease-in-out infinite;
+  }
+
+  .animate-liquid-wave {
+    animation: liquid-wave 4s ease-in-out infinite;
+  }
+
+  .animate-liquid-wave-delayed {
+    animation: liquid-wave-delayed 4s ease-in-out infinite;
+  }
+
+  .animate-liquid-stretch {
+    animation: liquid-stretch 0.6s ease-out;
+  }
+
+  .animate-liquid-pulse {
+    animation: liquid-pulse 0.6s ease-out;
+  }
+
+  .animate-in {
+    animation: scroll-fade-up 0.8s ease-out forwards !important;
+  }
+}

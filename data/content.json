@@ -1,0 +1,169 @@
+{
+  "hero": {
+    "badge": "Kanyakumari's Premium Digital Agency",
+    "headline": "Build a Digital Presence That Converts",
+    "subheadline": "We help local businesses grow with high-end branding, strategic social media, and high-performance websites.",
+    "ctaPrimary": "consult me",
+    "ctaSecondary": "WhatsApp Now",
+    "whatsappUrl": "https://wa.me/910000000000"
+  },
+  "services": [
+    {
+      "id": "branding",
+      "title": "Digital Branding",
+      "icon": "PenTool",
+      "features": [
+        "Logo design",
+        "Posters & Banners",
+        "Brand identity"
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Social Media",
+      "icon": "Megaphone",
+      "features": [
+        "Content creation",
+        "Reels strategy",
+        "Growth optimization"
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web Design",
+      "icon": "Monitor",
+      "features": [
+        "Business websites",
+        "Landing pages",
+        "Portfolio sites"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "title": "E-commerce Solutions",
+      "icon": "ShoppingCart",
+      "features": [
+        "Online stores",
+        "Payment integration",
+        "Inventory management"
+      ]
+    },
+    {
+      "id": "seo",
+      "title": "SEO & Marketing",
+      "icon": "Search",
+      "features": [
+        "Local SEO",
+        "Google Ads",
+        "Content marketing"
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "agency-redesign",
+      "title": "Agency Redesign",
+      "category": "Websites",
+      "description": "Modern layout with high conversion rates.",
+      "image": ""
+    },
+    {
+      "id": "cafe-identity",
+      "title": "Cafe Identity",
+      "category": "Branding",
+      "description": "Logo and menu design for local cafe.",
+      "image": ""
+    },
+    {
+      "id": "event-campaign",
+      "title": "Event Campaign",
+      "category": "Posters",
+      "description": "Social media posters for a music event.",
+      "image": ""
+    },
+    {
+      "id": "restaurant-website",
+      "title": "Restaurant Website",
+      "category": "Websites",
+      "description": "Full-featured restaurant website with online ordering system.",
+      "image": ""
+    },
+    {
+      "id": "fitness-branding",
+      "title": "Fitness Studio Branding",
+      "category": "Branding",
+      "description": "Complete brand identity for a modern fitness studio.",
+      "image": ""
+    },
+    {
+      "id": "ecommerce-store",
+      "title": "E-commerce Store",
+      "category": "Websites",
+      "description": "Custom online store with payment integration and inventory management.",
+      "image": ""
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "rahul-m",
+      "name": "Rahul M.",
+      "role": "Local Business Owner",
+      "text": "Pixelloop transformed our online presence. Our new website is clean, modern, and we've seen a 40% increase in leads within a month.",
+      "rating": 5
+    },
+    {
+      "id": "sneha-p",
+      "name": "Sneha P.",
+      "role": "Cafe Manager",
+      "text": "Their social media strategies and graphic design work are top-notch. They perfectly captured the vibe of our cafe.",
+      "rating": 5
+    },
+    {
+      "id": "arun-k",
+      "name": "Arun K.",
+      "role": "Startup Founder",
+      "text": "Fast delivery without compromising on quality. The futuristic touch they bring to their UI designs is phenomenal.",
+      "rating": 5
+    },
+    {
+      "id": "priya-s",
+      "name": "Priya S.",
+      "role": "Restaurant Owner",
+      "text": "The website they built for our restaurant increased our online orders by 300%. The design is beautiful and user-friendly.",
+      "rating": 5
+    },
+    {
+      "id": "karthik-r",
+      "name": "Karthik R.",
+      "role": "Fitness Trainer",
+      "text": "Outstanding branding work! They created a complete identity that perfectly represents our fitness studio's energy and values.",
+      "rating": 5
+    },
+    {
+      "id": "meera-l",
+      "name": "Meera L.",
+      "role": "E-commerce Seller",
+      "text": "Our online store is performing exceptionally well. The custom features and smooth checkout process have boosted our sales significantly.",
+      "rating": 5
+    }
+  ],
+  "contact": {
+    "title": "Let&apos;s start your project.",
+    "description": "Fill out the form and our team will get back to you within 24 hours. We&apos;re excited to hear about your business goals.",
+    "location": "Peyankuzhi, Vettuvilai, Kanyakumari District, Tamil Nadu",
+    "phone": "+91 00000 00000",
+    "email": "hello@pixelloop.agency",
+    "whatsapp": "+91 00000 00000",
+    "businessHours": {
+      "monday-friday": "9:00 AM - 6:00 PM",
+      "saturday": "10:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    }
+  },
+  "stats": {
+    "pageViews": 2850,
+    "inquiries": 156,
+    "projects": 18,
+    "rating": 4.9
+  }
+}
